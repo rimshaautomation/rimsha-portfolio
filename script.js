@@ -38,16 +38,16 @@ function pushMsg(text, who) {
 
 function replyFor(raw) {
   const q = raw.toLowerCase();
-  if (q.includes("work") || q.includes("bot") || q.includes("project")) {
-    return "Rimsha AI chatbots, n8n/Make workflow automations, voice agents, aur WordPress/web sites banati hain.";
+  if (q.includes("work") || q.includes("bot") || q.includes("project") || q.includes("voice")) {
+    return "Rimsha n8n/Make workflow automations, Botpress/Voiceflow AI chatbots, ElevenLabs voice agents, aur responsive web/WordPress builds par kaam karti hain.";
   }
   if (q.includes("auto") || q.includes("n8n") || q.includes("make")) {
-    return "n8n aur Make ke zariye sheets, alerts, aur AI steps ko automate kar ke time bachaya ja sakta hai.";
+    return "n8n aur Make ke zariye sheets, HR screening, calendar scheduling, aur AI steps ko automate kar ke time bachaya ja sakta hai.";
   }
-  if (q.includes("blog") || q.includes("post")) {
-    return "Blog posts yahan hain: rimshanaseemblog.wordpress.com";
+  if (q.includes("web") || q.includes("wordpress") || q.includes("site") || q.includes("blog")) {
+    return "Rimsha clean web pages, WordPress sites, aur blog setups banati hain—blog ke liye rimshanaseemblog.wordpress.com visit kar sakti hain.";
   }
-  return "Work, automation, ya blog ke baray mein pooch sakti hain, ya contact form se note bhej sakti hain.";
+  return "Automation, chatbots/voice agents, ya web builds ke baray mein pooch sakti hain, ya contact form se note bhej sakti hain.";
 }
 
 botToggle.addEventListener("click", () => {
